@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BigGee Bank • Transfer</title>
+    <link rel="stylesheet" href="/src/output.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+    <style>
+      .gradient{background: linear-gradient(40deg, rgba(45, 151, 221, 0.9), rgba(142, 105, 211, 0.603));}
+    </style>
+</head>
+<body class="bg-slate-200 p-5">
+
+    <section class="grid gap-7 sm:grid-cols-12">
+        
+        <aside class="bg-slate-200 rounded-lg sm:col-span-3 sm:block hidden sticky top-6">
+            
+            <div class="bg-white rounded-md">
+                <div class="flex items-center mb-3">
+                    <div class="m-4 h-12 w-12 gradient flex justify-center items-center text-center text-white font-semibold rounded-full">B</div>
+                    <div>
+                        <div class="text-lg font-bold">BigGee Bank</div>
+                        <div class="text-sm text-slate-600">Business</div>
+                    </div>
+                </div> 
+                
+                <nav class="grid gap-2 px-10 mb-4">
+                    <a class="text-black hover:bg-slate-200 rounded-lg p-2" href="/index.html"><i class="fa-solid fa-house"></i> Home</a>
+                    <a class="text-black hover:bg-slate-200 rounded-lg p-2" href=""><i class="fa-solid fa-landmark"></i> Finance</a>
+                    <a class="text-black hover:bg-slate-200 rounded-lg p-2" href=""><i class="fa-regular fa-gem"></i> Rewards</a>
+                    <a class="text-black hover:bg-slate-200 rounded-lg p-2" href="/card.html"><i class="fa-regular fa-credit-card"></i> Vitual Card</a>
+                    <a class="text-black hover:bg-slate-200 rounded-lg p-2" href=""><i class="fa-solid fa-gear"></i> Setting</a>
+                    <a class="text-black hover:bg-slate-200 rounded-lg p-2" href=""><i class="fa-solid fa-bars"></i> Statement</a>
+                    <a class="text-black hover:bg-slate-200 rounded-lg p-2" href=""><i class="fa-regular fa-moon"></i> Support</a>
+                    <a class="text-black hover:bg-slate-200 rounded-lg p-2 mb-6 mt-6" href=""><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
+                </nav>
+            </div>  
+        </aside>
+        
+        <section class="bg-white rounded-lg sm:col-span-9">
+            <div class="p-5">
+                <div class="text-black font-bold mb-2 text-2xl">Transfer Money</div>
+                <p class="text-gray-500 text-sm">Send funds to your account and others safely and instantly</p>
+                
+                 <!-- ACCOUNT TYPE -->
+        <div class="flex justify-between mt-3">
+            <div class="gradient py-2 cursor-pointer px-3 rounded-br-3xl rounded-tl-3xl transform transition hover:scale-110">BigGee account</div>
+            <div class="gradient py-2 cursor-pointer px-3 rounded-br-3xl rounded-tl-3xl transform transition hover:scale-110">Other account</div>
+            <div class="gradient py-2 cursor-pointer px-3 rounded-br-3xl rounded-tl-3xl transform transition hover:scale-110">International</div>
+        </div>
+
+        <div class="mt-5">
+            <div class="">From account</div>
+            <select class="border w-full rounded-br-3xl rounded-tl-3xl p-1" name="" id="">
+                <option value="">Checking</option>
+                <option value="">Savings</option>
+                <option value="">Credit Card</option>
+            </select>
+        </div>
+
+        <div class="mt-5">
+            <div class="">To account</div>
+            <input class="w-full border p-1 px-3 rounded-br-3xl rounded-tl-3xl" type="number">
+        </div>
+
+        <div class="mt-5">
+            <div class="">Amount</div>
+            <input class="w-full border p-1 px-3 rounded-br-3xl rounded-tl-3xl" type="number">
+        </div>
+
+         <div class="mt-5">
+            <div class="">Note</div>
+            <input class="w-full border p-1 px-3 rounded-br-3xl rounded-tl-3xl" type="text">
+        </div>
+
+       
+        <div class="mt-6 flex justify-end">
+            <div class="justify-center px-4">
+                <div class="transform transition hover:scale-110"><a class="gradient py-2 px-4 rounded-br-3xl rounded-tl-3xl" href="">Continue</a></div>
+            </div>
+        </div>
+    </div>
+            </div>
+        </section>
+        
+        
+    </section>
+    
+
+    
+       
+
+    
+</body>
+</html>

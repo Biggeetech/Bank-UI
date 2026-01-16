@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BigGee • Virtual Card</title>
+    <link rel="stylesheet" href="/src/output.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+    
+    <style>
+      .gradient{background: linear-gradient(40deg, rgba(45, 151, 221, 0.9), rgba(142, 105, 211, 0.603));}
+    </style>
+</head>
+
+<body class="font-[Poppins] bg-slate-200">
+
+    <section class="text-black relative min-h-screen max-w-md sm:max-w-[600px] mx-auto bg-slate-200 flex justify-center items-center perspective-[1000px]">
+
+        <!-- TOP LEFT CIRCLE -->
+        <div class="absolute h-60 w-60 rounded-full 
+           gradient
+            -translate-x-[150px] -translate-y-[100px]">
+        </div>
+
+        <!-- BOTTOM RIGHT CIRCLE -->
+        <div class="absolute h-60 w-60 rounded-full
+            gradient
+            translate-x-[150px] translate-y-[100px]">
+        </div>
+
+
+        <!-- CARD CONTAINER -->
+        <div class="relative h-[220px] w-[370px] transition duration-700 
+            transform-3d z-1
+            hover:transform-[rotateY(180deg)]">
+
+            <!-- FRONT FACE -->
+            <div class="absolute h-full w-full p-5 rounded-2xl 
+                bg-white/10 backdrop-blur-[25px]
+                shadow-[0_25px_45px_rgba(0,0,0,0.25)]
+                border border-white/10
+                backface-hidden flex flex-col">
+
+                <header class="flex justify-between items-center">
+                    <span class="flex items-center">
+                        <img src="/assets/images/master card logo.png" class="w-[50px] mr-2">
+                        <h5 class="text-[16px] font-normal">Master Card</h5>
+                    </span>
+
+                    <img src="/assets/images/chip.png" class="chip w-[50px]">
+                </header>
+
+                <div class="card-details flex items-end justify-between mt-10">
+                    <div>
+                        <h6 class="text-[10px] font-normal">Card Number</h6>
+                        <h5 class="Number text-[18px] tracking-wider font-normal">0809 2025 9040 4575</h5>
+                        <h5 class="name mt-5 font-normal">OWANATE DAVID BROWN</h5>
+                    </div>
+
+                    <div class="valid-date">
+                        <h6 class="text-[10px] font-normal">valid Thru</h6>
+                        <h6 class="text-[10px] font-normal">05/28</h6>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BACK FACE -->
+            <div class="absolute h-full w-full rounded-2xl 
+                bg-white/10 backdrop-blur-[25px]
+                transform-[rotateY(180deg)]
+                p-4 pt-5 
+                backface-hidden">
+
+                <h6 class="text-[8px] font-normal">
+                    For customer service call 0809 2025 9040 2004 or visit www.mastercard.com
+                </h6>
+
+                <span class="magnetic-strip absolute top-10 left-0 h-[45px] w-full bg-black"></span>
+
+                <div class="signature mt-20 h-10 w-[80%] rounded-md
+                    bg-[repeating-linear-gradient(#FFF,#FFF_3px,#eFeFeF_3px,#eFeFeF_9px)]
+                    flex justify-end items-center">
+                    <i class="text-black text-[12px] bg-white px-2 py-1 rounded-sm mr-[-30px]">005</i>
+                </div>
+
+                <h5 class="text-[8px] font-normal mt-4">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatum esse dolor fugiat,
+                    qui beatae eaque in libero ipsum tempore, corporis reprehenderit sequi repudiandae rem hic?
+                    Odio blanditiis necessitatibus non enim!
+                </h5>
+            </div>
+             
+        </div>
+            
+    </section>
+    
+    <!-- BUTTON SECTION -->
+     <section class="max-w-md sm:max-w-[600px] mx-auto">
+        
+        <div class="flex justify-between items-center">
+            
+                
+            <div class="p-2 rounded-br-3xl rounded-tl-3xl gradient transform transition hover:scale-110 mb-4">
+                <a class="" href="card details.html">
+                    <div class="flex justify-center"><i class="fa-solid fa-address-card"></i></div>
+                    <div class="">Card Details</div>
+                </a>
+            </div>
+            
+            <div class="p-2 rounded-br-3xl rounded-tl-3xl gradient transform transition hover:scale-110 mb-4">
+                <a href="card setting.html">
+                    <div class="flex justify-center"><i class="fa-solid fa-gear"></i></div>
+                    <div class="">Card Setting</div>
+                </a>
+            </div>
+            
+            <div class="p-2 rounded-br-3xl rounded-tl-3xl gradient transform transition hover:scale-110 mb-4">
+                <a href="">
+                    <div class="flex justify-center"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                    <div class="">Manage Dispute</div> 
+                </a>
+           </div>
+            
+        </div>
+    
+    </section>
+
+</body>
+</html>
